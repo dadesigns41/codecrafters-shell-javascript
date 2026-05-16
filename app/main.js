@@ -12,4 +12,9 @@ const rl = readline.createInterface({
  rl.on('line', (command) => {
   console.log(`${command}: command not found`);
     rl.prompt();
+
 });
+if (command === "exit") {
+  rl.close();
+  return;
+}

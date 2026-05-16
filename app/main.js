@@ -13,8 +13,9 @@ const rl = readline.createInterface({
   console.log(`${command}: command not found`);
     rl.prompt();
 
-});
-if (command === "exit") {
+    if (command === "exit") {
   rl.close();
   return;
 }
+
+});

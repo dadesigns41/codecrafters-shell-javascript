@@ -5,5 +5,3 @@ const rl = readline.createInterface({
   output: process.stdout,
   prompt: "$ ",
 });
-
-// TODO: Uncomment the code below to pass the first stage
